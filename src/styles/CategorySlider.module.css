@@ -119,3 +119,16 @@ border: #c40000 1px solid;
     color: white;
 }
 
+
+@media only screen and (max-width: 600px) {
+    .bcon {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr); 
+        gap: 10px; 
+        justify-items: center;
+    }
+
+    .b1 {
+        grid-column: span 2; 
+    }
+}
