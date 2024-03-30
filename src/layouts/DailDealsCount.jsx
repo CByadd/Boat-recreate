@@ -43,11 +43,11 @@ const DailDealsCount = ({ highlight, tittle }) => {
       </h2>
      
         <div className={styles.dailycount}>
-<img src="https://www.boat-lifestyle.com/cdn/shop/files/Strip_Web_copy_f885e21a-8a07-4edb-a29f-83389f1783d5_1400x.png?v=1709533317" alt="" />
+<img src="https://www.boat-lifestyle.com/cdn/shop/files/Strip_Web_7e8d9cac-7c19-4f8a-942b-31ee37358ec3_1400x.jpg?v=1711779751" alt="" />
 <div className={styles.time}>
-      <span>{timeLeft.hours.toString().padStart(2, '0')}:</span>
-      <span>{timeLeft.minutes.toString().padStart(2, '0')}:</span>
-      <span>{timeLeft.seconds.toString().padStart(2, '0')}</span>
+      <span><p>Starting in</p>{timeLeft.hours.toString().padStart(2, '0')} <p>Hours</p>:</span>
+      <span>{timeLeft.minutes.toString().padStart(2, '0')}<p>Minutes</p>:</span>
+      <span>{timeLeft.seconds.toString().padStart(2, '0')}<p>Seconds</p></span>
     </div>
         </div>
         

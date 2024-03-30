@@ -263,9 +263,43 @@ cursor: pointer;
 }
 
 .time{
-    color: white;
+    color: var(--secondary-background);
     position: absolute;
     font-size: 3rem;
     margin-top: 30px;
+    margin-left: 13rem;
     font-weight: bolder;
+    display: flex;
+}
+
+.time span{
+    display: flex;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.time span p{
+font-size: 20px;
+text-align:center;
+justify-content: center;
+margin: 10px;
+font-weight: 300;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+    .time{
+        font-size: 1rem;
+        margin-left: 0;
+        margin-bottom: 10px;
+
+    }
+
+    .time span p{
+        display: none;
+    }
 }
