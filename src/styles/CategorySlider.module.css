@@ -133,7 +133,9 @@ border: #c40000 1px solid;
         grid-column: span 2; 
     }
 
-    
+    .btn{
+        display: none;
+    }
      
      
   }
