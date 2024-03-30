@@ -7,7 +7,7 @@ const DailDealsCount = ({ highlight, tittle }) => {
     const calculateTimeLeft = () => {
         const now = new Date();
         const midnight = new Date(now);
-        midnight.setHours(24, 0, 0, 0); // Set time to next midnight
+        midnight.setHours(24, 0, 0, 0); 
         const difference = midnight - now;
         let timeLeft = {};
     
@@ -18,7 +18,7 @@ const DailDealsCount = ({ highlight, tittle }) => {
             seconds: Math.floor((difference / 1000) % 60),
           };
         } else {
-          // If difference is negative, set time left to 0
+         
           timeLeft = { hours: 0, minutes: 0, seconds: 0 };
         }
     
@@ -33,7 +33,7 @@ const DailDealsCount = ({ highlight, tittle }) => {
         }, 1000);
     
         return () => clearInterval(timer);
-      }, []); // Only run once on mount
+      }, []); 
     
 
   return (
