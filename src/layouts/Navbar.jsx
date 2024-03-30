@@ -5,7 +5,7 @@ import styles from '../styles/Navbar.module.css'
 const Navbar = () => {
   return (
     <nav className={styles.container}>
-    <img src="/public/images/logo.png" alt="" />
+    <img src="/images/logo.png" alt="logo" />
     <ul>
     <li><a href="#home">Home</a></li>
   <li><a href="#features">Features</a></li>
