@@ -288,3 +288,17 @@ justify-content: center;
 margin: 10px;
 font-weight: 300;
 }
+
+
+
+@media only screen and (max-width: 600px) {
+   .time{
+    font-size: 1rem;
+    margin-left: 0;
+    margin-bottom:10px;
+   }
+
+   .time span p{
+    display: none;
+   }
+  }
