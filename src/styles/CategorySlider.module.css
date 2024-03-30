@@ -30,9 +30,15 @@ justify-content: space-between;
     position: relative;
     flex-direction: column;
 padding:10px;
+border: #c40000 1px solid;
+
 }
 
-
+.category_box p{
+    color: #c40000;
+    font-family: metro;
+    font-weight: 900;
+}
 .category_box_container img{
     height: auto;
     max-height: 100px;
