@@ -5,7 +5,7 @@ import ProductSlider from "../layouts/ProductSlider";
 import newLaunches from "../json/newLaunches.json";
 import ailDeals from "../json/DailDeals.json";
 import bestSellerCategoriesVideos from "../json/bestSellerCategories.json";
-
+import DailDeals from "../layouts/DailDeals";
 import DailDealsCount from "../layouts/DailDealsCount";
 import Benefits from "../layouts/Benefits"
 
@@ -30,26 +30,17 @@ const Products = () => {
       <DailDealsCount
       tittle={"Daily"}
       highlight={"Deals"}/>
-   
+     <DailDeals
+      data={ailDeals}  
+      type={"product-slider"}
+      
+     />
 
-     
-
-      <ProductSlider
-        data={ailDeals}
-        type={"product-slider"}
-        tittle={"Daily"}
-        highlight={"Deals"}
-
-      />
       <ProductSlider
         data={newLaunches}
         type={"product-slider"}
         tittle={"New"}
         highlight={"Launches"}
-
-        
-
-
       />
      
 

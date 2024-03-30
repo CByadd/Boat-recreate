@@ -7,7 +7,7 @@ const DailDealsCount = ({ highlight, tittle }) => {
     const calculateTimeLeft = () => {
         const now = new Date();
         const midnight = new Date(now);
-        midnight.setHours(24, 0, 0, 0); 
+        midnight.setHours(24, 0, 0, 0); // Set time to next midnight
         const difference = midnight - now;
         let timeLeft = {};
     
@@ -18,7 +18,7 @@ const DailDealsCount = ({ highlight, tittle }) => {
             seconds: Math.floor((difference / 1000) % 60),
           };
         } else {
-         
+          // If difference is negative, set time left to 0
           timeLeft = { hours: 0, minutes: 0, seconds: 0 };
         }
     
@@ -33,7 +33,7 @@ const DailDealsCount = ({ highlight, tittle }) => {
         }, 1000);
     
         return () => clearInterval(timer);
-      }, []); 
+      }, []); // Only run once on mount
     
 
   return (
@@ -43,11 +43,11 @@ const DailDealsCount = ({ highlight, tittle }) => {
       </h2>
      
         <div className={styles.dailycount}>
-<img src="https://www.boat-lifestyle.com/cdn/shop/files/Strip_Web_7e8d9cac-7c19-4f8a-942b-31ee37358ec3_1400x.jpg?v=1711779751" alt="" />
+<img src="https://www.boat-lifestyle.com/cdn/shop/files/Strip_Web_copy_f885e21a-8a07-4edb-a29f-83389f1783d5_1400x.png?v=1709533317" alt="" />
 <div className={styles.time}>
-      <span><p>Starting in</p>{timeLeft.hours.toString().padStart(2, '0')} <p>Hours</p>:</span>
-      <span>{timeLeft.minutes.toString().padStart(2, '0')}<p>Minutes</p>:</span>
-      <span>{timeLeft.seconds.toString().padStart(2, '0')}<p>Seconds</p></span>
+      <span>{timeLeft.hours.toString().padStart(2, '0')}:</span>
+      <span>{timeLeft.minutes.toString().padStart(2, '0')}:</span>
+      <span>{timeLeft.seconds.toString().padStart(2, '0')}</span>
     </div>
         </div>
         
